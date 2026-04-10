@@ -5,7 +5,7 @@
 ## 安装
 
 ```
-https://fullpeople.github.io/time-stop/manifest.json
+https://obr.dnd.center/timestop/manifest.json
 ```
 
 ## 功能
