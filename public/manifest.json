@@ -1,0 +1,10 @@
+{
+  "name": "时停模式",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "FullPeople",
+  "homepage_url": "https://github.com/FullPeople/time-stop",
+  "description": "DM右键开启时停模式：电影级黑边滤镜 + 禁止玩家操作，方便叙事",
+  "icon": "https://fullpeople.github.io/time-stop/icon.svg",
+  "background_url": "https://fullpeople.github.io/time-stop/background.html"
+}
