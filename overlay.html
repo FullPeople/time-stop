@@ -9,14 +9,11 @@ html,body{height:100%;overflow:hidden;background:transparent}
 .cinema.show{opacity:1}
 .top{top:0}
 .bottom{bottom:0}
-.label{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);color:rgba(255,255,255,0.15);font-size:24px;font-weight:700;font-family:-apple-system,sans-serif;letter-spacing:8px;pointer-events:none;opacity:0;transition:opacity 1.5s ease 0.5s}
-.label.show{opacity:1}
 </style>
 </head>
 <body>
 <div class="cinema top" id="top"></div>
 <div class="cinema bottom" id="bottom"></div>
-<div class="label" id="label">时 停</div>
 <script type="module" src="/src/overlay.ts"></script>
 </body>
 </html>

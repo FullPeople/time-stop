@@ -38,7 +38,7 @@ OBR.onReady(async () => {
     icons: [
       {
         icon: `${import.meta.env.BASE_URL}icon.svg`,
-        label: "开启时停",
+        label: "开启/关闭时停",
         filter: {
           roles: ["GM"],
           min: 0,
@@ -71,7 +71,7 @@ OBR.onReady(async () => {
     icons: [
       {
         icon: `${import.meta.env.BASE_URL}icon.svg`,
-        label: "开启时停",
+        label: "开启/关闭时停",
         filter: {
           roles: ["GM"],
         },
